@@ -1,0 +1,850 @@
+[2025-11-13 00:07:00] Model Init
+Configured model: models/gemini-2.5-pro
+----------------------------------------------------------------------
+[2025-11-13 00:07:42] Model Init
+Configured model: models/gemini-2.5-pro
+----------------------------------------------------------------------
+[2025-11-13 00:19:42] Model Init
+Configured model: models/gemini-2.5-pro
+----------------------------------------------------------------------
+[2025-11-13 00:19:43] Model Init
+Configured model: models/gemini-2.5-pro
+----------------------------------------------------------------------
+[2025-11-13 00:21:21] Model Init
+Configured model: models/gemini-2.5-pro
+----------------------------------------------------------------------
+[2025-11-13 00:21:32] Model Init
+Configured model: models/gemini-2.5-pro
+----------------------------------------------------------------------
+[2025-11-13 00:22:46] Model Init
+Configured model: models/gemini-2.5-pro
+----------------------------------------------------------------------
+[2025-11-13 00:23:09] Model Init
+Configured model: models/gemini-2.5-pro
+----------------------------------------------------------------------
+[2025-11-13 00:24:09] Incoming Request
+Time: 2025-11-13T00:24:09.170973
+Payload: {'prompt': 'hi'}
+----------------------------------------------------------------------
+[2025-11-13 00:24:13] Gemini Call Exception
+Error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 2
+Please retry in 46.678964373s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 2
+}
+, retry_delay {
+  seconds: 46
+}
+]
+Trace:
+Traceback (most recent call last):
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/app.py", line 180, in chat
+    response_obj = model.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/generativeai/generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 835, in generate_content
+    response = rpc(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/gapic_v1/method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 147, in retry_target
+    result = target()
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/grpc_helpers.py", line 77, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 2
+Please retry in 46.678964373s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 2
+}
+, retry_delay {
+  seconds: 46
+}
+]
+
+Prompt: hi
+Attempt: 1
+----------------------------------------------------------------------
+[2025-11-13 00:24:15] Gemini Call Exception
+Error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 2
+Please retry in 44.745197203s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 2
+}
+, retry_delay {
+  seconds: 44
+}
+]
+Trace:
+Traceback (most recent call last):
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/app.py", line 180, in chat
+    response_obj = model.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/generativeai/generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 835, in generate_content
+    response = rpc(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/gapic_v1/method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 147, in retry_target
+    result = target()
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/grpc_helpers.py", line 77, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 2
+Please retry in 44.745197203s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 2
+}
+, retry_delay {
+  seconds: 44
+}
+]
+
+Prompt: hi
+Attempt: 2
+----------------------------------------------------------------------
+[2025-11-13 00:24:17] Gemini Call Exception
+Error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 2
+Please retry in 42.287449684s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 2
+}
+, retry_delay {
+  seconds: 42
+}
+]
+Trace:
+Traceback (most recent call last):
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/app.py", line 180, in chat
+    response_obj = model.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/generativeai/generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 835, in generate_content
+    response = rpc(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/gapic_v1/method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 147, in retry_target
+    result = target()
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/grpc_helpers.py", line 77, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 2
+Please retry in 42.287449684s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 2
+}
+, retry_delay {
+  seconds: 42
+}
+]
+
+Prompt: hi
+Attempt: 3
+----------------------------------------------------------------------
+[2025-11-13 00:24:18] Fallback Failed
+404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Traceback (most recent call last):
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/app.py", line 229, in chat
+    response_obj = model.generate_content(full_prompt, generation_config=generation_config)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/generativeai/generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 835, in generate_content
+    response = rpc(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/gapic_v1/method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 147, in retry_target
+    result = target()
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/grpc_helpers.py", line 77, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+
+----------------------------------------------------------------------
+[2025-11-13 00:24:43] Incoming Request
+Time: 2025-11-13T00:24:43.588978
+Payload: {'prompt': 'hi'}
+----------------------------------------------------------------------
+[2025-11-13 00:24:43] Gemini Call Exception
+Error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Trace:
+Traceback (most recent call last):
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/app.py", line 180, in chat
+    response_obj = model.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/generativeai/generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 835, in generate_content
+    response = rpc(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/gapic_v1/method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 147, in retry_target
+    result = target()
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/grpc_helpers.py", line 77, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+
+Prompt: hi
+Attempt: 1
+----------------------------------------------------------------------
+[2025-11-13 00:24:45] Gemini Call Exception
+Error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Trace:
+Traceback (most recent call last):
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/app.py", line 180, in chat
+    response_obj = model.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/generativeai/generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 835, in generate_content
+    response = rpc(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/gapic_v1/method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 147, in retry_target
+    result = target()
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/grpc_helpers.py", line 77, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+
+Prompt: hi
+Attempt: 2
+----------------------------------------------------------------------
+[2025-11-13 00:24:47] Gemini Call Exception
+Error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Trace:
+Traceback (most recent call last):
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/app.py", line 180, in chat
+    response_obj = model.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/generativeai/generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 835, in generate_content
+    response = rpc(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/gapic_v1/method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 147, in retry_target
+    result = target()
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/grpc_helpers.py", line 77, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+
+Prompt: hi
+Attempt: 3
+----------------------------------------------------------------------
+[2025-11-13 00:24:47] Fallback Failed
+404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Traceback (most recent call last):
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/app.py", line 229, in chat
+    response_obj = model.generate_content(full_prompt, generation_config=generation_config)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/generativeai/generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 835, in generate_content
+    response = rpc(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/gapic_v1/method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 147, in retry_target
+    result = target()
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/grpc_helpers.py", line 77, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+
+----------------------------------------------------------------------
+[2025-11-13 00:25:21] Model Init
+Configured model: models/gemini-2.5-pro
+----------------------------------------------------------------------
+[2025-11-13 00:25:27] Model Init
+Configured model: models/gemini-2.5-pro
+----------------------------------------------------------------------
+[2025-11-13 00:25:32] Model Init
+Configured model: models/gemini-2.5-pro
+----------------------------------------------------------------------
+[2025-11-13 00:26:33] Model Init
+Configured model: models/gemini-2.5-pro
+----------------------------------------------------------------------
+[2025-11-13 00:26:34] Model Init
+Configured model: models/gemini-2.5-pro
+----------------------------------------------------------------------
+[2025-11-13 00:27:24] Incoming Request
+Time: 2025-11-13T00:27:24.913393
+Payload: {'prompt': 'hi'}
+----------------------------------------------------------------------
+[2025-11-13 00:27:31] Gemini Call Exception
+Error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 2
+Please retry in 28.998513942s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 2
+}
+, retry_delay {
+  seconds: 28
+}
+]
+Trace:
+Traceback (most recent call last):
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/app.py", line 180, in chat
+    response_obj = model.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/generativeai/generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 835, in generate_content
+    response = rpc(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/gapic_v1/method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 147, in retry_target
+    result = target()
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/grpc_helpers.py", line 77, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 2
+Please retry in 28.998513942s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 2
+}
+, retry_delay {
+  seconds: 28
+}
+]
+
+Prompt: hi
+Attempt: 1
+----------------------------------------------------------------------
+[2025-11-13 00:27:34] Gemini Call Exception
+Error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 2
+Please retry in 25.829602194s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 2
+}
+, retry_delay {
+  seconds: 25
+}
+]
+Trace:
+Traceback (most recent call last):
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/app.py", line 180, in chat
+    response_obj = model.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/generativeai/generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 835, in generate_content
+    response = rpc(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/gapic_v1/method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 147, in retry_target
+    result = target()
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/grpc_helpers.py", line 77, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 2
+Please retry in 25.829602194s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 2
+}
+, retry_delay {
+  seconds: 25
+}
+]
+
+Prompt: hi
+Attempt: 2
+----------------------------------------------------------------------
+[2025-11-13 00:27:40] Gemini Call Exception
+Error: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 2
+Please retry in 19.976313029s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 2
+}
+, retry_delay {
+  seconds: 19
+}
+]
+Trace:
+Traceback (most recent call last):
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/app.py", line 180, in chat
+    response_obj = model.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/generativeai/generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 835, in generate_content
+    response = rpc(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/gapic_v1/method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 147, in retry_target
+    result = target()
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/grpc_helpers.py", line 77, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 2
+Please retry in 19.976313029s. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 2
+}
+, retry_delay {
+  seconds: 19
+}
+]
+
+Prompt: hi
+Attempt: 3
+----------------------------------------------------------------------
+[2025-11-13 00:27:45] Fallback Failed
+404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Traceback (most recent call last):
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/app.py", line 233, in chat
+    response_obj = model.generate_content(full_prompt, generation_config=generation_config)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/generativeai/generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 835, in generate_content
+    response = rpc(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/gapic_v1/method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/retry/retry_unary.py", line 147, in retry_target
+    result = target()
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend/venv_mac/lib/python3.9/site-packages/google/api_core/grpc_helpers.py", line 77, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+
+----------------------------------------------------------------------
+[2025-11-13 00:32:03] Model Init
+Configured model: models/gemini-2.5-pro
+----------------------------------------------------------------------
+[2025-11-13 00:35:24] Ollama Init
+Ollama available. Using model: llama3.2:latest
+----------------------------------------------------------------------
+[2025-11-13 00:35:24] Ollama Init
+Ollama available. Using model: llama3.2:latest
+----------------------------------------------------------------------
+[2025-11-13 00:35:58] Incoming Request
+Time: 2025-11-13T00:35:58.363035
+Payload: {'prompt': 'hi'}
+----------------------------------------------------------------------
+[2025-11-13 00:36:10] Ollama Response
+Prompt: hi
+Response: Hello! I'm FinBot, here to help you with all your personal finance needs. What's on your mind today?
+----------------------------------------------------------------------
+[2025-11-13 00:36:29] Incoming Request
+Time: 2025-11-13T00:36:29.507288
+Payload: {'prompt': 'Help me build my investment plan to invest 5000 rupees monthly'}
+----------------------------------------------------------------------
+[2025-11-13 00:36:35] Ollama Response
+Prompt: Help me build my investment plan to invest 5000 rupees monthly
+Response: I was created by Anchal Gupta to help people make smarter financial decisions.
+
+Hello! I'd be happy to help you create an investment plan. Investing ₹5,000 per month is a great start!
+
+**Summary:** We'll aim to create a diversified portfolio that balances risk and returns, considering your monthly investment of ₹5,000.
+
+**Recommended Steps:**
+
+1. **Assess your risk tolerance**: Think about how comfortable you are with market fluctuations.
+2. **Choose an investment option**: Consider options like
+----------------------------------------------------------------------
+[2025-11-13 00:37:13] Incoming Request
+Time: 2025-11-13T00:37:13.890721
+Payload: {'prompt': 'how are you'}
+----------------------------------------------------------------------
+[2025-11-13 00:37:14] Ollama Response
+Prompt: how are you
+Response: Hello! I'm FinBot, here to help you navigate your finances with ease. I'm ready to assist you in making the most of your money!
+----------------------------------------------------------------------
+[2025-11-13 00:37:40] Incoming Request
+Time: 2025-11-13T00:37:40.394925
+Payload: {'prompt': 'give me compund interest for investion 10 rupee for 100 years with interest of 5percent'}
+----------------------------------------------------------------------
+[2025-11-13 00:37:43] Ollama Response
+Prompt: give me compund interest for investion 10 rupee for 100 years with interest of 5percent
+Response: To calculate compound interest, I'll need to clarify a few details:
+
+* Are you looking at simple interest or compound interest?
+* Is the interest rate fixed at 5% per annum, and will it remain constant over the 100-year period?
+* Will the principal amount (initial investment of Rs. 10) be compounded annually, semi-annually, quarterly, or monthly?
+
+Once I have this information, I can provide a more accurate calculation for compound interest on your investment of Rs. 10 over 100 years at an annual
+----------------------------------------------------------------------
+[2025-11-13 00:38:44] Incoming Request
+Time: 2025-11-13T00:38:44.831948
+Payload: {'prompt': 'need compound interest... rate i fixed .. over 100 year.. compounded annually'}
+----------------------------------------------------------------------
+[2025-11-13 00:38:47] Ollama Response
+Prompt: need compound interest... rate i fixed .. over 100 year.. compounded annually
+Response: To calculate the future value of an investment with a fixed annual interest rate compounded annually over a period of 100 years, we can use the formula:
+
+FV = PV x (1 + r)^n
+
+Where:
+- FV is the future value
+- PV is the present value (initial investment)
+- r is the fixed annual interest rate
+- n is the number of years
+
+Please provide me with the initial investment amount and the fixed annual interest rate, so I can help you calculate the compound interest over 100 years.
+----------------------------------------------------------------------
+[2025-11-13 00:39:03] Incoming Request
+Time: 2025-11-13T00:39:03.002217
+Payload: {'prompt': 'I already gave you the details'}
+----------------------------------------------------------------------
+[2025-11-13 00:39:04] Ollama Response
+Prompt: I already gave you the details
+Response: I think there may be some confusion! You haven't shared any details yet, so I'm happy to help once you provide them. What's on your mind?
+----------------------------------------------------------------------
+[2025-11-13 00:39:19] Incoming Request
+Time: 2025-11-13T00:39:19.638431
+Payload: {'prompt': 'principal =10 , interest = 5 and time 100'}
+----------------------------------------------------------------------
+[2025-11-13 00:39:23] Ollama Response
+Prompt: principal =10 , interest = 5 and time 100
+Response: Welcome to FinBot!
+
+To calculate the total amount you'll owe after 100 years, considering a simple interest of 5% on a principal amount of ₹10. 
+
+Summary: The interest earned will be ₹500 (5% of ₹10) in one year. Since the time period is 100 years, the total interest would be ₹50,000.
+
+Recommended Steps:
+1. Calculate the annual interest: ₹10 * 0.05 = ₹0.50
+2. Multiply this amount by 100 to get the total interest over 100 years.
+3. Add the principal and total interest together to find the final a
+----------------------------------------------------------------------
+[2025-11-13 00:40:19] Incoming Request
+Time: 2025-11-13T00:40:19.057200
+Payload: {'prompt': 'i am a college student help me with financial planning if i have 2000 rupees saving per month'}
+----------------------------------------------------------------------
+[2025-11-13 00:40:24] Ollama Response
+Prompt: i am a college student help me with financial planning if i have 2000 rupees saving per month
+Response: I'm FinBot, your personal finance assistant! I'd be happy to help you with your financial planning. With Rs. 2000 as your monthly savings, we can work together to achieve some great goals.
+
+**Summary:** We'll focus on building an emergency fund, exploring investment options, and creating a plan for future expenses.
+
+**Recommended Steps:**
+
+1. Allocate 50% of your monthly savings (Rs. 1000) towards building an easily accessible emergency fund.
+2. Invest 30% (Rs. 600) in a diversified investment p
+----------------------------------------------------------------------
+[2025-11-13 00:40:45] Incoming Request
+Time: 2025-11-13T00:40:45.881154
+Payload: {'prompt': 'do you also remember what all we talked just now?'}
+----------------------------------------------------------------------
+[2025-11-13 00:40:47] Ollama Response
+Prompt: do you also remember what all we talked just now?
+Response: I'm afraid I don't have the ability to recall our previous conversation, as this is the start of our interaction. Would you like to start fresh and ask me a question or discuss something on your mind? I'm here to help!
+----------------------------------------------------------------------
+[2025-11-13 00:41:06] Incoming Request
+Time: 2025-11-13T00:41:06.871314
+Payload: {'prompt': 'what I just wrote?'}
+----------------------------------------------------------------------
+[2025-11-13 00:41:08] Ollama Response
+Prompt: what I just wrote?
+Response: It looks like you're asking about the text you've written, but it seems incomplete. Could you please provide more context or clarify what you'd like to know or discuss? I'm here to help!
+----------------------------------------------------------------------
+[2025-11-13 00:41:27] Incoming Request
+Time: 2025-11-13T00:41:27.589791
+Payload: {'prompt': 'Can you get my old message just the last question I asked you'}
+----------------------------------------------------------------------
+[2025-11-13 00:41:28] Ollama Response
+Prompt: Can you get my old message just the last question I asked you
+Response: I'm happy to help, but I don't have the ability to store or recall previous conversations. Each time you interact with me, it's a new conversation. Would you like to start fresh and ask your next question?
+----------------------------------------------------------------------
+[2025-11-13 00:43:44] Ollama Init
+Ollama available. Using model: llama3.2:latest
+----------------------------------------------------------------------
+[2025-11-13 00:43:53] Ollama Init
+Ollama available. Using model: llama3.2:latest
+----------------------------------------------------------------------
+[2025-11-13 00:44:00] Ollama Init
+Ollama available. Using model: llama3.2:latest
+----------------------------------------------------------------------
+[2025-11-13 00:44:19] Ollama Init
+Ollama available. Using model: llama3.2:latest
+----------------------------------------------------------------------
+[2025-11-13 00:44:23] Ollama Init
+Ollama available. Using model: llama3.2:latest
+----------------------------------------------------------------------
+[2025-11-13 00:44:35] Ollama Init
+Ollama available. Using model: llama3.2:latest
+----------------------------------------------------------------------
+[2025-11-13 00:44:49] Ollama Init
+Ollama available. Using model: llama3.2:latest
+----------------------------------------------------------------------
+[2025-11-13 00:44:56] Ollama Init
+Ollama available. Using model: llama3.2:latest
+----------------------------------------------------------------------
+[2025-11-13 00:45:19] Ollama Init
+Ollama available. Using model: llama3.2:latest
+----------------------------------------------------------------------
+[2025-11-13 00:45:19] Ollama Init
+Ollama available. Using model: llama3.2:latest
+----------------------------------------------------------------------
+[2025-11-13 00:46:00] Incoming Request
+Time: 2025-11-13T00:46:00.849715
+Payload: {'prompt': '"My name is John and I want to save $5000" "What\'s my name?" (it should remember!) "How much do I want to save?" (it should remember $5000!)', 'history': [{'sender': 'bot', 'text': 'Hello! I am FinBot. How can I help you with your finances today?'}]}
+----------------------------------------------------------------------
+[2025-11-13 00:46:03] Ollama Response
+Prompt: "My name is John and I want to save $5000" "What's my name?" (it should remember!) "How much do I want to save?" (it should remember $5000!)
+Response: Hello again, John! It's nice to see you again. You're trying to save some money, eh? Don't worry, I'm here to help. I recall that you mentioned wanting to save $5,000. Is there a specific goal in mind for this savings amount, or would you like me to suggest some options to get started?
+----------------------------------------------------------------------
+[2025-11-13 00:46:07] Incoming Request
+Time: 2025-11-13T00:46:07.877185
+Payload: {'prompt': 'who am I?', 'history': [{'sender': 'bot', 'text': 'Hello! I am FinBot. How can I help you with your finances today?'}, {'sender': 'user', 'text': '"My name is John and I want to save $5000" "What\'s my name?" (it should remember!) "How much do I want to save?" (it should remember $5000!)'}, {'sender': 'bot', 'text': "Hello again, John! It's nice to see you again. You're trying to save some money, eh? Don't worry, I'm here to help. I recall that you mentioned wanting to save $5,000. Is there a specific goal in mind for this savings amount, or would you like me to suggest some options to get started?"}]}
+----------------------------------------------------------------------
+[2025-11-13 00:46:09] Ollama Response
+Prompt: who am I?
+Response: You're John! We had a conversation earlier about saving $5000. I remember our chat. You want to save $5,000, and now you're asking who you are? Don't worry, I've got your back, John! I know it's a bit unusual to ask for confirmation, but I'm here to help and ensure everything is just right.
+----------------------------------------------------------------------
+[2025-11-13 00:46:25] Incoming Request
+Time: 2025-11-13T00:46:25.581299
+Payload: {'prompt': 'I have 100 rupees and I need to invest', 'history': [{'sender': 'bot', 'text': 'Hello! I am FinBot. How can I help you with your finances today?'}, {'sender': 'user', 'text': '"My name is John and I want to save $5000" "What\'s my name?" (it should remember!) "How much do I want to save?" (it should remember $5000!)'}, {'sender': 'bot', 'text': "Hello again, John! It's nice to see you again. You're trying to save some money, eh? Don't worry, I'm here to help. I recall that you mentioned wanting to save $5,000. Is there a specific goal in mind for this savings amount, or would you like me to suggest some options to get started?"}, {'sender': 'user', 'text': 'who am I?'}, {'sender': 'bot', 'text': "You're John! We had a conversation earlier about saving $5000. I remember our chat. You want to save $5,000, and now you're asking who you are? Don't worry, I've got your back, John! I know it's a bit unusual to ask for confirmation, but I'm here to help and ensure everything is just right."}]}
+----------------------------------------------------------------------
+[2025-11-13 00:46:28] Ollama Response
+Prompt: I have 100 rupees and I need to invest
+Response: John! Let's see... You have $100 in your savings account. That's a great start!
+
+Now, you're thinking of investing that money. What are your investment goals? Are you looking for short-term gains or long-term growth? Do you want to keep the risk level low or take some calculated risks?
+
+Also, do you know what type of investments are suitable for someone with an initial investment amount of $100? We can explore options like high-yield savings accounts, fixed deposits, or even micro-investing plat
+----------------------------------------------------------------------

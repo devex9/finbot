@@ -1,0 +1,50 @@
+==========================================
+QUICK START: Ollama (Free, No Rate Limits!)
+==========================================
+
+STEP 1: Install Ollama
+-----------------------
+Visit: https://ollama.ai
+Download and install for macOS
+
+OR use Homebrew:
+  brew install ollama
+
+
+STEP 2: Start Ollama
+--------------------
+Open a terminal and run:
+  ollama serve
+
+(Keep this running in the background)
+
+
+STEP 3: Download a Model
+------------------------
+In a new terminal, run:
+  ollama pull llama3.2
+
+This downloads a 2GB model (takes a few minutes)
+
+
+STEP 4: Run the Backend
+-----------------------
+cd "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-backend"
+source venv_mac/bin/activate
+python app_ollama.py
+
+
+STEP 5: Start Frontend
+----------------------
+cd "/Users/ajaykumar/Downloads/Anchal Project/finbot-project/finbot-frontend"
+npm run dev
+
+
+That's it! No API keys, no rate limits! 🎉
+
+
+TROUBLESHOOTING:
+- If "Ollama not available": Make sure "ollama serve" is running
+- Test: curl http://localhost:11434/api/tags
+- Make sure you pulled a model: ollama pull llama3.2
+
